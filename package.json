@@ -58,7 +58,7 @@
     "gulp-uglify": "~1.2.0",
     "gulp-useref": "~1.2.0",
     "gulp-util": "^3.0.6",
-    "http-proxy": "~1.11.1",
+    "http-proxy": "~1.18.1",
     "jshint-stylish": "~2.0.1",
     "json-stringify-safe": "^5.0.1",
     "karma-chai": "^0.1.0",
@@ -75,7 +75,7 @@
     "protractor": "~2.1.0",
     "request": "^2.58.0",
     "require-dir": "~0.3.0",
-    "tough-cookie": "^2.0.0",
+    "tough-cookie": "^6.0.0",
     "uglify-save-license": "~0.4.1",
     "wiredep": "^3.0.0-beta",
     "yargs": "^3.14.0"
